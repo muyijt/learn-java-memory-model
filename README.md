@@ -16,7 +16,7 @@
 
 ## 堆
 - 所有线程共享一个堆内存。引用类型实例对象存储在堆内存中
-- [堆内存模型图](./堆内存模型.eddx)
+![堆内存模型图](https://edrawcloudpubliccn.oss-cn-shenzhen.aliyuncs.com/viewer/self/38637691/share/2026-2-9/1770648429/main.svg)
 - 年轻代:老年代=1:2
 - Edge:S0:S1=8:1:1
 - minor GC:年轻代
